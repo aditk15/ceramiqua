@@ -5,7 +5,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Bathwares | The Ceramiqua",
-  description: "Transform your bathroom with our luxury bathware collection – faucets, sinks, showers, vanities, and more.",
+  description: "Transform your bathroom with our luxury bathware collection – faucets, sinks, showers, vanities, and more. test ",
 }
 
 export default function BathwaresPage() {
